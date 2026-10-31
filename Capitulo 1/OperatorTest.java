@@ -1,0 +1,24 @@
+public class OperatorTest {
+    public static void main(String[] args) {
+        int a = 12, b = 8, c = 6;
+
+        System.out.println(a + " " + b + " " + c);
+        a = c;
+        System.out.println(a + " " + b + " " + c);
+        c += b;
+        System.out.println(a + " " + b + " " + c);
+        a = b + c;
+        System.out.println(a + " " + b + " " + c);
+        a++;
+        ++b;
+        c = a++ + ++b;
+        System.out.println(a + " " + b + " " + c);
+
+        double quotient;
+        int x = 6;
+        int y = 10;
+        quotient = (double) x / y;
+
+        System.out.println(quotient);
+    }
+}
