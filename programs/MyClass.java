@@ -1,5 +1,9 @@
 public class MyClass {
+    public static void PrintText(String arg) {
+        System.out.println(arg);
+    }
+
     public static void main(String args[]) {
-        System.out.println("Hello World");
+        PrintText("Hello World V2");
     }
 }
