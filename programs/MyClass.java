@@ -4,6 +4,12 @@ public class MyClass {
     }
 
     public static void main(String args[]) {
-        PrintText("Hello World V2");
+        if (args.length != 0) {
+            PrintText(args[1]);
+        }
+
+        else {
+            PrintText("No args provided");
+        }
     }
 }
