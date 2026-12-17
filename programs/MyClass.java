@@ -5,7 +5,7 @@ public class MyClass {
 
     public static void main(String args[]) {
         if (args.length != 0) {
-            PrintText(args[1]);
+            PrintText(args[0]);
         }
 
         else {
